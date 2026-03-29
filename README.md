@@ -59,3 +59,21 @@ Thanks to these amazing open source projects:
 - [SegmentAnything](https://github.com/facebookresearch/segment-anything)
 - [Marigold](https://github.com/prs-eth/Marigold)
 - Sample images in `input_images` are sampled from [DIODE](https://diode-dataset.org/) dataset.
+
+## Citation
+
+[Paper](https://ieeexplore.ieee.org/document/11263860)
+
+```bibtex
+@INPROCEEDINGS{11385908,
+  author={Ma, Sanggyun and Choi, Wonjoon and Park, Jihun and Kim, Jaeyeul and Im, Sunghoon},
+  booktitle={2026 International Conference on Electronics, Information, and Communication (ICEIC)}, 
+  title={Semantic-Enhanced Monocular Depth Estimation via Fusion and Distillation of Foundation Models}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-5},
+  keywords={Training;Attention mechanisms;Foundation models;Fuses;Depth measurement;Computational modeling;Semantics;Benchmark testing;Transformers;Computational efficiency;Foundation model;Monocular depth estimation;Zero-shot depth estimation;Knowledge distillation},
+  doi={10.1109/ICEIC69189.2026.11385908}
+}
+```
